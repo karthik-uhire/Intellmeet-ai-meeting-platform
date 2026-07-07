@@ -1,0 +1,19 @@
+import { StrictMode } from "react";
+import { createRoot } from "react-dom/client";
+import "./index.css";
+import App from "./App";
+
+console.log(
+  `%c██╗███╗   ██╗████████╗███████╗██╗     ██╗     ███╗   ███╗███████╗███████╗████████╗\n██║████╗  ██║╚══██╔══╝██╔════╝██║     ██║     ████╗ ████║██╔════╝██╔════╝╚══██╔══╝\n██║██╔██╗ ██║   ██║   █████╗  ██║     ██║     ██╔████╔██║█████╗  █████╗     ██║   \n██║██║╚██╗██║   ██║   ██╔══╝  ██║     ██║     ██║╚██╔╝██║██╔══╝  ██╔══╝     ██║   \n██║██║ ╚████║   ██║   ███████╗███████╗███████╗██║ ╚═╝ ██║███████╗███████╗   ██║   \n╚═╝╚═╝  ╚═══╝   ╚═╝   ╚══════╝╚══════╝╚══════╝╚═╝     ╚═╝╚══════╝╚══════╝   ╚═╝`,
+  "color: #6366f1; font-weight: bold; font-family: monospace; line-height: 1.2; text-shadow: 0 0 10px rgba(99, 102, 241, 0.3);"
+);
+console.log(
+  `%c🚀 IntellMeet Enterprise Platform Initialized Successfully!`,
+  "font-size: 14px; color: #a5b4fc; font-weight: bold; padding: 4px 0;"
+);
+
+createRoot(document.getElementById("root")!).render(
+  <StrictMode>
+    <App />
+  </StrictMode>
+);
